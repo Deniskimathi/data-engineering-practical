@@ -1,0 +1,9 @@
+<sales>
+  <record>
+    <sale_id>1</sale_id>
+    <product_name>LAPTOP</product_name>
+    <category>ELECTRONICS</category>
+    <quantity>2</quantity>
+    <price>85000</price>
+  </record>
+</sales>

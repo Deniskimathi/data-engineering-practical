@@ -1,0 +1,8 @@
+pandas #data manipulation
+pymysql #create a connection with sql
+sqlalchemy
+lxml
+pyarrow
+fastparquet
+openpyxl
+pymongo
